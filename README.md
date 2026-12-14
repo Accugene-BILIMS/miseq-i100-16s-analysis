@@ -12,7 +12,7 @@ The workflow currently provided in this repository uses fastp for primer and rea
 | `Jtax_based_code/Jtax_joining/run_join_only.py` | Join paired reads with JTax `JoinPairedRead.pl` |
 | `Jtax_based_code/Ngap_remove/remove_ngap.py` | Remove the joining N-gap and corresponding quality characters |
 | `Jtax_based_code/QIIME2_follow_analysis/` | QIIME 2 commands, input manifest example, and classifier information |
-| `metadata_233samples.csv` | Sample IDs, experimental conditions, and follow-up analysis inclusion |
+| `Metadata/metadata_233samples.csv` | Sample IDs, experimental conditions, and follow-up analysis inclusion |
 
 ## Requirements
 
@@ -95,7 +95,7 @@ See the [QIIME 2 instructions](Jtax_based_code/QIIME2_follow_analysis/README.md)
 
 ## Sample metadata
 
-`metadata_233samples.csv` describes 233 sequencing libraries. Multiple libraries can originate from the same biological sample and represent different target regions or experimental conditions. Of these libraries, 164 were included in the follow-up analysis and 69 were excluded, as indicated by `yes` and `no` in the `used_in_followup_analysis` column.
+`Metadata/metadata_233samples.csv` describes 233 sequencing libraries. Multiple libraries can originate from the same biological sample and represent different target regions or experimental conditions. Of these libraries, 164 were included in the follow-up analysis and 69 were excluded, as indicated by `yes` and `no` in the `used_in_followup_analysis` column.
 
 | Column | Description |
 | --- | --- |
