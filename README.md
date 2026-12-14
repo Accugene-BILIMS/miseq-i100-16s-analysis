@@ -4,6 +4,8 @@ Analysis scripts and sample metadata for a study evaluating how 16S rRNA gene ta
 
 The workflow currently provided in this repository uses fastp for primer and read length trimming, JTax for direct joining, N-gap removal, and QIIME 2 for denoising and taxonomic classification.
 
+![16S rRNA analysis workflow using fastp, JTax direct joining, N-gap removal, and QIIME 2](Images/jtax_pipeline.png)
+
 ## Repository contents
 
 | File or directory | Purpose |
